@@ -1,8 +1,10 @@
 import AboutSection from "./components/AboutSection.jsx";
 import ContactSection from "./components/ContactSection.jsx";
 import CustomCursor from "./components/CustomCursor.jsx";
+import CustomScrollbar from "./components/CustomScrollbar.jsx";
 import HeroSection from "./components/HeroSection.jsx";
 import JourneySection from "./components/JourneySection.jsx";
+import LoadingScreen from "./components/LoadingScreen.jsx";
 import MotionToggle from "./components/MotionToggle.jsx";
 import ProofStrip from "./components/ProofStrip.jsx";
 import SiteFooter from "./components/SiteFooter.jsx";
@@ -16,7 +18,9 @@ export default function App() {
 
   return (
     <>
+      <LoadingScreen />
       <CustomCursor />
+      <CustomScrollbar />
       <div className="grain" aria-hidden="true" />
       <div className="columns" aria-hidden="true">
         <span />
